@@ -1,6 +1,19 @@
 # License Plate Detection using OpenCV and Haar Cascade Classifier
 Haar Cascade File: haarcascade_russian_plate_number.xml
 
+### Name: Kowshik Ram S
+### Register Number: 212225230143
+## Aim
+To implement a License Plate Detection system using OpenCV and Haar Cascade Classifier, draw bounding boxes, crop the detected region, and blur the license plate to improve privacy. The detection accuracy is improved by tuning Haar Cascade parameters.
+
+## Software Used
+Python 3.7 or above  
+OpenCV (opencv-python)  
+NumPy  
+Matplotlib  
+Jupyter Notebook (Anaconda)  
+Haar Cascade File: haarcascade_russian_plate_number.xml
+
 ## Algorithm
 Import necessary libraries such as OpenCV and Matplotlib  
 Read the input vehicle image  
